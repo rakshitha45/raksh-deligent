@@ -1,0 +1,31 @@
+payment_id,order_id,payment_method,payment_status
+PAY001,ORD001,PayPal,Completed
+PAY002,ORD002,PayPal,Completed
+PAY003,ORD003,PayPal,Pending
+PAY004,ORD004,Debit Card,Refunded
+PAY005,ORD005,PayPal,Pending
+PAY006,ORD006,PayPal,Completed
+PAY007,ORD007,Credit Card,Pending
+PAY008,ORD008,Gift Card,Completed
+PAY009,ORD009,Credit Card,Failed
+PAY010,ORD010,Debit Card,Failed
+PAY011,ORD011,PayPal,Completed
+PAY012,ORD012,PayPal,Completed
+PAY013,ORD013,Debit Card,Completed
+PAY014,ORD014,PayPal,Completed
+PAY015,ORD015,Bank Transfer,Failed
+PAY016,ORD016,PayPal,Failed
+PAY017,ORD017,Gift Card,Completed
+PAY018,ORD018,Gift Card,Completed
+PAY019,ORD019,Credit Card,Completed
+PAY020,ORD020,PayPal,Completed
+PAY021,ORD021,Credit Card,Refunded
+PAY022,ORD022,Gift Card,Completed
+PAY023,ORD023,PayPal,Completed
+PAY024,ORD024,Gift Card,Completed
+PAY025,ORD025,PayPal,Completed
+PAY026,ORD026,PayPal,Failed
+PAY027,ORD027,Bank Transfer,Completed
+PAY028,ORD028,Credit Card,Completed
+PAY029,ORD029,Bank Transfer,Completed
+PAY030,ORD030,Credit Card,Completed
